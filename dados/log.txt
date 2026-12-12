@@ -21776,3 +21776,19 @@
 [11/12/2026 22:17:15] ATENCAO: Consumo minimo ultrapassado!
 [11/12/2026 22:17:16] Leitura concluida
 [11/12/2026 22:17:16] ==================================================
+[12/12/2026 00:54:51] ==================================================
+[12/12/2026 00:54:51] Iniciando leitura automatica do hidrometro
+[12/12/2026 00:54:51] Ciclo: 2026-11-09 -> 2026-12-12
+[12/12/2026 00:54:51] Tentativa 1/4...
+[12/12/2026 00:54:51] Leitura capturada: 23050.55 m3
+[12/12/2026 00:54:51] Dias decorridos (fracao): 32.7048
+[12/12/2026 00:54:51] Media diaria: 68.4 m3/dia
+[12/12/2026 00:54:51] Salvo em: /home/runner/work/hidrometro-messina/hidrometro-messina/dados/historico.csv
+[12/12/2026 00:54:51] Consumo no ciclo: 2237.01 m3
+[12/12/2026 00:54:51] % do minimo: 103.6%
+[12/12/2026 00:54:51] Projecao: 2257.2 m3 (104.5%)
+[12/12/2026 00:54:51] Custo atual: R$ 34542.07
+[12/12/2026 00:54:51] Custo projecao: R$ 35200.73
+[12/12/2026 00:54:51] ATENCAO: Consumo minimo ultrapassado!
+[12/12/2026 00:54:51] Leitura concluida
+[12/12/2026 00:54:51] ==================================================
