@@ -22842,3 +22842,27 @@
 [22/12/2026 20:39:01] Custo projecao: R$ 39980.65
 [22/12/2026 20:39:01] Leitura concluida
 [22/12/2026 20:39:01] ==================================================
+[23/12/2026 00:07:10] ==================================================
+[23/12/2026 00:07:10] Iniciando leitura automatica do hidrometro
+[23/12/2026 00:07:10] Ciclo: 2026-12-12 -> 2027-01-14
+[23/12/2026 00:07:10] Tentativa 1/4...
+[23/12/2026 00:07:25] Erro na tentativa 1: HTTPSConnectionPool(host='backend.metam.com.br', port=443): Read timed out. (read timeout=15)
+[23/12/2026 00:07:25] Aguardando 60s...
+[23/12/2026 00:08:25] Tentativa 2/4...
+[23/12/2026 00:08:41] Erro na tentativa 2: HTTPSConnectionPool(host='backend.metam.com.br', port=443): Read timed out. (read timeout=15)
+[23/12/2026 00:08:41] Aguardando 60s...
+[23/12/2026 00:09:41] Tentativa 3/4...
+[23/12/2026 00:09:56] Erro na tentativa 3: HTTPSConnectionPool(host='backend.metam.com.br', port=443): Read timed out. (read timeout=15)
+[23/12/2026 00:09:56] Aguardando 60s...
+[23/12/2026 00:10:56] Tentativa 4/4...
+[23/12/2026 00:11:02] Leitura capturada: 23844.37 m3
+[23/12/2026 00:11:02] Dias decorridos (fracao): 10.6743
+[23/12/2026 00:11:02] Media diaria: 73.53 m3/dia
+[23/12/2026 00:11:02] Salvo em: /home/runner/work/hidrometro-messina/hidrometro-messina/dados/historico.csv
+[23/12/2026 00:11:02] Consumo no ciclo: 784.93 m3
+[23/12/2026 00:11:02] % do minimo: 36.3%
+[23/12/2026 00:11:02] Projecao: 2426.49 m3 (112.3%)
+[23/12/2026 00:11:02] Custo atual: R$ 27959.04
+[23/12/2026 00:11:02] Custo projecao: R$ 40723.48
+[23/12/2026 00:11:03] Leitura concluida
+[23/12/2026 00:11:03] ==================================================
